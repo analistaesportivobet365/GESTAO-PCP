@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Gestão PCP \u0026 Expedição Premium",
+  "description": "Sistema premium para gestão automática de PCP, faturamento e expedição de pedidos com controle de prazos e alertas em tempo real.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

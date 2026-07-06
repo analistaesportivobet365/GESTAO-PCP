@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme {
+  --color-zinc-950: #09090b;
+  --color-zinc-900: #18181b;
+  --color-zinc-800: #27272a;
+  --color-zinc-700: #3f3f46;
+  --color-zinc-500: #71717a;
+  --color-zinc-400: #a1a1aa;
+  --color-zinc-50: #fafafa;
+  --color-gold: #d4af37;
+  --color-blue-500: #3b82f6;
+  --color-sky-500: #0ea5e9;
+  --color-green-500: #22c55e;
+  --color-red-500: #ef4444;
+  --color-orange-500: #f97316;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+body {
+  background-color: #09090b;
+  color: #fafafa;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* Custom CSS utilities from Elegant Dark theme */
+.glass-panel {
+  background: rgba(24, 24, 27, 0.85);
+  border: 1px solid rgba(39, 39, 42, 0.6);
+  backdrop-filter: blur(8px);
+}
+
+.kpi-card {
+  border-top-width: 4px;
+}
+
+.gold-text {
+  color: #d4af37;
+}
+
+.gold-border {
+  border-top-color: #d4af37;
+}
+
+.blue-border {
+  border-top-color: #3b82f6;
+}
+
+.light-blue-border {
+  border-top-color: #0ea5e9;
+}
+
+.green-border {
+  border-top-color: #22c55e;
+}
+
+.red-border {
+  border-top-color: #ef4444;
+}
+
+.orange-border {
+  border-top-color: #f97316;
+}

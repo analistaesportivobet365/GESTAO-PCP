@@ -1,0 +1,60 @@
+{
+  "entities": {
+    "dashboardState": {
+      "title": "dashboardState",
+      "description": "The central persistent synchronized state of the transport audit dashboard",
+      "type": "object",
+      "properties": {
+        "pedidos": {
+          "type": "array",
+          "description": "List of active and historical orders"
+        },
+        "importLogs": {
+          "type": "array",
+          "description": "Audit trails for spreadsheet feed imports"
+        },
+        "alteracaoLogs": {
+          "type": "array",
+          "description": "Audit logs of manual cell mutations"
+        },
+        "baseDate": {
+          "type": "string",
+          "description": "The simulated/actual operational clock date of the warehouse"
+        },
+        "selectedMonth": {
+          "type": "string",
+          "description": "The active month filter of faturamento"
+        },
+        "excludedCarriers": {
+          "type": "array",
+          "description": "The custom ignore list for transport carrier SLA counts"
+        },
+        "isFreshDefault": {
+          "type": "boolean",
+          "description": "Indicator of pristine untampered initial state"
+        }
+      }
+    }
+    "chunkState": {
+      "title": "chunkState",
+      "description": "A split collection data segment holding an array of items",
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "description": "Items partitioned into this specific chunk"
+        }
+      }
+    }
+  },
+  "firestore": {
+    "/app_data/main": {
+      "schema": "dashboardState",
+      "description": "The single source of truth document for the entire system"
+    },
+    "/app_data/{chunkId}": {
+      "schema": "chunkState",
+      "description": "Split chunk data files containing subset list items"
+    }
+  }
+}
